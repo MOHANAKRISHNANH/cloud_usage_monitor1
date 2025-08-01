@@ -1,0 +1,7 @@
+Date,Service,UsageHours,Cost
+2025-07-01,Compute,10,20.0
+2025-07-01,Storage,100,5.0
+2025-07-02,Compute,12,24.0
+2025-07-02,Storage,110,5.5
+2025-07-03,Database,5,15.0
+2025-07-03,Compute,14,28.0
